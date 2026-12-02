@@ -51,7 +51,7 @@ permalink: /publications/
 <!-- Paper 04 -->
 🗹 [<span style="color:Blue;font-family:Trebuchet MS;">**BeHGAN: Bengali Handwritten Word Generation from Plain Text Using Generative Adversarial Networks**</span>](https://ieeexplore.ieee.org/document/11491831) <br>
 <span style="color:black;font-family:Georgia">
-	<font size="3"><strong>Authors</strong>: <strong style="color: green">Md. Rakibul Islam</strong>, Md. Kamrozzaman Bhuiyan, Safwan Muntasir, Arifur Rahman Jawad, and <strong style="color: green">Most. Sharmin Sultana Samu</strong></font>
+	<font size="3"><strong>Authors</strong>: Md. Rakibul Islam, Md. Kamrozzaman Bhuiyan, Safwan Muntasir, Arifur Rahman Jawad, and <strong style="color: green">Most. Sharmin Sultana Samu</strong></font>
 </span>
 <br>
 <span style="color:black;font-family:Georgia">
