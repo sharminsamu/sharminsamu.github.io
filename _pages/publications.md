@@ -12,6 +12,10 @@ permalink: /publications/
 	<font size="3"><strong>Authors</strong>: Md. Zahid Hossain, Md. Rakibul Islam, and <strong style="color: green">Most. Sharmin Sultana Samu</strong></font>
 </span>
 <br>
+<span style="color:black;font-family:Georgia">
+	<font size="3"><strong>Journal:</strong><em> Neural Computing and Applications</em></font> ([Neural Computing and Applications](https://link.springer.com/journal/521))
+</span>
+<br>
 
 <!-- Paper 01 -->
 🗹 [<span style="color:Blue;font-family:Trebuchet MS;">**BaP-Bench: A Bias-Aware Bangla Paraphrase Benchmark for Measuring Instruction-Guided Gender Debiasing and Evaluating Transformer Models**</span>](https://aclanthology.org/2026.gebnlp-1.9/) <br>
